@@ -1,3 +1,8 @@
 this is line 
 this is line
+<<<<<<< HEAD
 batch2
+=======
+for batch1
+>>>>>>> feature-branch
+hi
